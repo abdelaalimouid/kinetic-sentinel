@@ -91,7 +91,7 @@ Ethics: wording is strictly “at risk” / “drivers” / “follow-up”; no 
 ### Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/abdelaalimouid/kinetic-sentinel.git
 cd rhs_dataset
 pip install -r requirements.txt
 ```
