@@ -66,11 +66,11 @@ Confusion matrix and **fairness audit** (F₂ by gender) are computed and displa
 
 *Velocity of BMI and Sleep Volatility are among the top drivers of risk.*
 
-![SHAP: Top drivers of risk](docs/shap_drivers.png)
+![SHAP: Top drivers of risk](img/shap_summary_plot.png)
 
 *The Sentinel Safety Net: High Recall ensures minimal missed cases.*
 
-![Confusion matrix / Sentinel safety](docs/sentinel_safety.png)
+![Confusion matrix / Sentinel safety](img/conf_matrix.png)
 
 ### Explainability & Risk Report
 
